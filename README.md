@@ -48,6 +48,17 @@ RTSP Camera / Video
   React Dashboard
 ```
 
+## Project Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Vehicle Analytics
+![Vehicle Analytics](screenshots/vehicle-analytics.png)
+
+### API / System View
+![API and System View](screenshots/vehicle-analyticsapi.png)
+
 ## Technology Stack
 
 | Component | Technology |
