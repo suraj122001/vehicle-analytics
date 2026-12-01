@@ -1,0 +1,58 @@
+# Secrets
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Database storage
+postgres-data/
+
+# Python environments and cache
+.venv/
+venv/
+env/
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+deepstream/pyds-env/
+deepstream/yolo-env/
+*.whl
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+
+# Local videos and logs
+test-videos/
+*.mp4
+*.log
+
+# Generated model artifacts
+*.engine
+*.caffemodel
+*.onnx.data
+models/Secondary_CarColor/cal_trt.bin
+
+# Backup scripts
+*backup*.py
+*.pre_*
+
+# Local project state notes
+PROJECT_MASTER_STATE.md
+deepstream/PROJECT_MASTER_STATE.md
+
+# Nested upstream repository metadata
+**/.git/
+
+# Compiled DeepStream binaries
+*.o
+*.so
+
+# Downloaded model weights
+*.pt
+
+# Duplicate ONNX model (root-level model is used)
+deepstream/DeepStream-Yolo/models/yolov8n.onnx
